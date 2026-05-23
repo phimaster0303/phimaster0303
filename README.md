@@ -14,8 +14,3 @@
   <img align="center" alt="Github" width="32px" src="https://user-images.githubusercontent.com/3369400/139447912-e0f43f33-6d9f-45f8-be46-2df5bbc91289.png" style="padding-right:10px;" />
 </div>
 
-<br>
-
-<div align=center>
-  <img align=center height=250 alt="top langs" src="https://github-readme-stats-2-phimaster0303s-projects.vercel.app/api/top-langs?username=phimaster0303&theme=dark&border_radius=10px&CACHE_SECONDS=600&layout=compact" />
-</div>
